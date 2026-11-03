@@ -1,5 +1,38 @@
-# 💫 About Me:
-# Hi, I'm Srivathsa 👋<br><br>### 💻 Computer Science Engineering Student | Aspiring Software Engineer<br><br>I’m a Computer Science Engineering student passionate about **building real-world applications, solving problems, and continuously learning new technologies**.<br><br>I enjoy working across **Full-Stack Development, AI/ML, Cybersecurity, Blockchain, and Data Structures & Algorithms**.<br><br>### 🚀 What I Work With<br><br>**Languages**<br><br>* Java<br>* Python<br>* JavaScript<br>* C / C++<br><br>**Development**<br><br>* React.js<br>* Node.js<br>* Express.js<br>* Spring Boot<br>* HTML & CSS<br><br>**Databases**<br><br>* MySQL<br>* MongoDB<br><br>**Other Technologies**<br><br>* Git & GitHub<br>* REST APIs<br>* Blockchain<br>* AI/ML<br>* Cybersecurity<br><br>### 🔭 Currently<br><br>* Building real-world software projects<br>* Improving my **DSA & problem-solving** skills<br>* Exploring **Cybersecurity and AI/ML**<br>* Learning how to design **secure and scalable applications**<br><br>### 🎯 My Goal<br><br>To become a **Software Engineer** capable of building secure, scalable, intelligent, and impactful technology.<br><br>### 🤝 Let's Connect<br><br>I'm always interested in learning, collaborating, and building something useful.<br><br>**Keep learning. Keep building. Keep improving. 🚀**<br>
+💫 About Me
+
+Hi, I'm Srivathsa 👋
+
+💻 Computer Science Engineering Student | Aspiring Software Engineer
+
+Passionate about building real-world applications, solving problems, and learning new technologies. Interested in Full-Stack Development, AI/ML, Cybersecurity, Blockchain, and DSA.
+
+🚀 Skills & Technologies
+
+Languages: Java, Python, JavaScript, C/C++
+
+Frontend: React.js, HTML, CSS
+
+Backend: Spring Boot, Node.js, Express.js, Django
+
+Databases: MySQL, MongoDB
+
+Other: Git, GitHub, REST APIs, Blockchain, AI/ML
+
+🔭 Currently
+
+Building real-world software projects
+
+Improving DSA and problem-solving skills
+
+Exploring AI/ML and Cybersecurity
+
+Learning to build secure and scalable applications
+
+🎯 Career Goal
+
+To become a Software Engineer who builds secure, scalable, intelligent, and impactful solutions.
+
+🤝 Connect With Me<br><br>I'm always interested in learning, collaborating, and building something useful.<br><br>**Keep learning. Keep building. Keep improving. 🚀**<br>
 
 
 ## 🌐 Socials:
